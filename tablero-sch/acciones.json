@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-21",
-  "titulo_fecha": "Lunes 21 de diciembre · actualizado 2:00 pm",
+  "titulo_fecha": "Lunes 21 de diciembre · actualizado 4:05 pm",
   "acciones": [
     {
       "id": "b1",
@@ -54,10 +54,10 @@
       "prioridad": "rojo",
       "cliente": "Armando Ávila",
       "unidad": "Titán Terex 29–35 t · MH-91316 · Guadalajara",
-      "accion": "Justin presenta propuesta · Se le volvió a marcar 2 veces al mediodía (4 intentos hoy sin respuesta) y se le envió WhatsApp 9:17 am. Dejar pasar un par de horas y mandar mensaje corto o reintentar llamada más tarde para saber qué le resolvieron en el banco el sábado y coordinar la propuesta de la MH-91316.",
+      "accion": "Justin presenta propuesta · ¡Contestó hoy 3:31 pm! Dijo: “el miércoles me pagan y en cuanto caiga t trasfiero”. A las 3:32–3:36 pm se le propuso llamada rápida de 5 min y se le dio opción de apartar hoy con lo que pueda y completar el miércoles. Estar al pendiente de su respuesta hoy y coordinar con Justin la propuesta/reserva de la MH-91316.",
       "contexto": "Hoy lun 21/12 12:13 pm (nota): “LE MARQUE DOS VECES MAS Y NO HA CONTESTADO”. Antes 9:32 am (nota): “LE MARQUE TEMPRANO DOS VECES Y LE MANDE MSJ PERO NO HAY CONTESTADO, MARCAR DESPUES DE LAS 12”. 9:17 am (WA): “Buenos días Armando!! bonito inicio de semana 😁”. Nota sáb 19/12 10:50 am: iba al banco el sábado a ver qué le resolvieron y hablaban en la tarde. Vie 18/12: llamada 11:26 am para confirmar apartado de la MH-91316 (en inventario, en negociación). Acción: Justin presenta propuesta (no pasar con Gabriel).",
       "tipo": "llamada",
-      "mensaje": "Qué onda Armando, te intenté marcar hace un rato pero seguro andabas ocupado. ¿Cómo te fue el sábado en el banco? Cuando tengas un chance dime qué te resolvieron para ver cómo le damos para adelante con la titán.",
+      "mensaje": "Armando, cuando te desocupes avísame si nos echamos esos 5 minutos hoy o si prefieres dejarlo listo para el miércoles en cuanto te caiga el pago, para ir apartando la titán.",
       "video": "",
       "lead_id": "Laa4eaba2"
     },
@@ -66,10 +66,10 @@
       "prioridad": "rojo",
       "cliente": "Francisco Guzmán",
       "unidad": "Elevador articulado 60' diésel · Altamira, Tamps. ($400k–$550k MXN)",
-      "accion": "Contestó al mediodía (Validación de equipo) · El Genie 2017 le gustó (“Está súper”) pero se le eleva de presupuesto ($400k–$550k MXN); tras nota de voz aceptó ver opción JLG (“Ok JLG”, 12:46 pm). Pedir opción JLG a Compras dentro de presupuesto (60' articulado diésel, puesto en Altamira) y mandársela en cuanto salga.",
+      "accion": "Pedir opción JLG a Compras (Validación de equipo) · Hoy 2:57 pm se le confirmó que en cuanto salgan opciones se las mandamos y 3:09 pm contestó “Ok muchas gracias”. Pedir a Compras elevador articulado 60' diésel JLG dentro de $400k–$550k MXN puesto en Altamira y mandárselo en cuanto salga.",
       "contexto": "Hoy lun 21/12 12:46 pm (cliente): “Ok JLG” tras nota de voz enviada a las 12:45 pm. Antes 12:42 pm (cliente): “Está súper / Pero si se me eleva algo ..” al preguntarle qué le pareció el Genie 2017 (seguimiento enviado 12:17 pm, nota 12:18 pm). Sáb 19/12 12:00 pm: se le envió cotización y fotos del 2017 Genie Z60/37FE puesto y facturado en Altamira. Sáb 10:08 am: cuida buen estado de llantas y cero fugas. Vie 18/12: elevador mín. 60 pies articulado diésel, Altamira, presupuesto $400k–$550k MXN para todo; abierto a subasta con orientación.",
       "tipo": "pedir_a_compras",
-      "mensaje": "Súper Francisco, ya estoy revisando opciones JLG de 60 pies articulado diésel que se ajusten mejor a tu presupuesto, cuidando que vengan bien de llantas y sin fugas. En cuanto tenga una buena opción puesta en Altamira te la paso por acá.",
+      "mensaje": "Qué onda Francisco, ya estamos revisando opciones de JLG articulado de 60 pies dentro de tu presupuesto puesto en Altamira; en cuanto tenga la primera ficha con precio te la paso por acá.",
       "video": "",
       "lead_id": "L33fc62e1"
     },
@@ -90,9 +90,9 @@
       "cliente": "Víctor Manuel (Acámbaro, Gto.)",
       "unidad": "Grúa articulada (levanta 1.5–2 ton, domos/postes) · Acámbaro, Gto.",
       "tipo": "llamar",
-      "accion": "Llamar hoy lunes para revisar la cotización de la articulada de 6.7 t (14 m) y aclarar dudas · El vie 18/12 12:23 pm pasó a Cotización formal con PDF cotizado y había pedido llamada el viernes después de las 4 pm o el lunes. Márcale hoy sin prometer crédito ni términos no confirmados.",
+      "accion": "Seguimiento enviado hoy 3:04 pm · Se le preguntó por WhatsApp si pudo ver la cotización de la articulada de 6.7 t (14 m) y se le ofreció llamada rápida. Si no contesta hoy en la tarde, marcarle mañana temprano sin prometer crédito ni términos no confirmados.",
       "contexto": "Vie 18/12 12:34 pm: oportunidad movida a Cotización formal. 12:23-12:24 pm: se le envió PDF cotizado (articulada 6.7 t, 14 m de alcance, más económica) avisándole que la revise para platicarla por llamada hoy lunes. 11:27 am: se le adelantó que se encontró una opción más económica de 6.7 t y 14 m. Antes: 10:27 am preguntó si hay crédito o contado riguroso; nota 11:02 am: le interesó una ya vendida, pidió que le marcaran hoy después de las 4 pm o el lunes.",
-      "mensaje": "Qué tal Víctor, ¿pudiste echarle un ojo a la cotización de la articulada de 6.7 toneladas que te mandé? Si te parece, ahorita te marco rápido para ver qué te pareció y resolver cualquier duda.",
+      "mensaje": "Qué tal Víctor, ayer te escribí para ver si pudiste revisar la cotización de la articulada de 6.7 t. ¿Tienes unos minutos hoy para platicarla rápido y ver cualquier duda?",
       "id": "b7",
       "lead_id": "L716442a8",
       "video": ""
@@ -102,10 +102,10 @@
       "prioridad": "rojo",
       "cliente": "Gaspar Méndez",
       "unidad": "Titán 20-23 t (presupuesto $1.5M MXN para este año) · Hermosillo",
-      "accion": "Contestó hoy 11:12 am (“Más tarde le llamo”) · Lead caliente ($1.5M MXN, compra este año) sobre la propuesta de la titán de 20 t ($70,000 USD + IVA puesta en Hermosillo). Esperar su llamada hoy en la tarde; si no marca antes de las 4:30 pm, enviar un toque ligero.",
+      "accion": "Cierre caliente · Hoy 2:35–2:39 pm se le mandó precio final ($1,550,000 neto puesta en Hermosillo por la titán de 20 t), Constancia de Situación Fiscal, Portal Contribuyente, fotos y audios. Dar seguimiento puntual a su confirmación y pago para cerrar antes de fin de año.",
       "contexto": "Hoy lun 21/12 11:12 am (cliente): “Más tarde le llamo”; 11:13 am se le respondió “Perfecto, por acá estoy al tanto”. Antes 10:42 am se le envió seguimiento sobre la propuesta de la titán de 20 t ($70,000 USD + IVA con flete incluido a Hermosillo). Vie 18/12: marcó buscando opciones para compra este año (presupuesto $1.5M MXN), se le mandó audio y ubicación.",
       "tipo": "esperar",
-      "mensaje": "Buenas tardes Sr. Gaspar, aquí sigo pendiente por si le queda espacio ahorita para platicar de la propuesta de la titán de 20 ton puesta en Hermosillo.",
+      "mensaje": "Qué tal Sr. Gaspar, solo para confirmar que le llegaron bien los documentos fiscales y los detalles de la titán de 20 t en $1,550,000 neto puesta en Hermosillo. Cualquier cosa que necesite para avanzar, aquí estoy al pendiente.",
       "video": "",
       "lead_id": "L3bc962bf"
     },
@@ -114,19 +114,19 @@
       "prioridad": "rojo",
       "cliente": "Carlos Miceli Coello",
       "unidad": "Articulada 7 t (4 t a 5 m) · Tuxtla Gutiérrez, Chiapas",
-      "accion": "Cotización puesta en Tuxtla enviada el vie 18/12 1:24 pm · El sáb 19/12 12:20 pm se le preguntó si pudo revisarla y sigue sin responder. Espera hoy en la mañana; si no contesta antes de mediodía, márcale breve para saber qué le pareció.",
+      "accion": "Seguimiento enviado hoy 3:05 pm · Se le volvió a preguntar por WhatsApp cómo vio la cotización puesta en Tuxtla (enviada vie 18/12) y se ofreció llamada breve. Esperar respuesta; si no contesta, marcarle mañana temprano.",
       "contexto": "Sáb 19/12 12:20 pm: se le escribió “Buenas tardes Carlos, tuviste oportunidad de revisar la cotización que te compartí?”. Vie 18/12 1:24 pm: se le envió CarlosMiceli-gruaarticulada.pdf puesta en Tuxtla Gutiérrez, Chiapas.",
       "tipo": "esperar",
-      "mensaje": "¿Cómo viste la cotización puesta en Tuxtla, Carlos? Si quieres revisamos cualquier detalle o te marco un minutito para platicarla.",
+      "mensaje": "Hola Carlos, ¿sí pudiste echarle un ojo a la cotización puesta en Tuxtla? Si prefieres, te marco 3 minutos para revisarla juntos.",
       "video": "",
       "lead_id": "L12bb86ff"
     },
     {
-      "prioridad": "rojo",
+      "prioridad": "ambar",
       "cliente": "Mario García (Logmine, Durango)",
       "unidad": "Titán 25-30 t · tubos de 30 m",
       "tipo": "esperar",
-      "accion": "El mar 15/12 11:06 am se le preguntó si alguna de la plataforma le late y el peso de cada tubo y la distancia a la que los movería. Espera su respuesta; si hoy no contesta, márcale. No prometer garantía. Ojo: la MH-91316 está en negociación con otro cliente (ver «Ojo»).",
+      "accion": "Seguimiento enviado hoy 3:27 pm · Se le escribió por WhatsApp ofreciendo llamada de 5 min para ver la maniobra de los tubos (nota 3:28 pm: mensaje para activar). Esperar su respuesta.",
       "contexto": "Mar 15/12 11:06 am: “Mario, ¿alguna de la plataforma te late? Para confirmarte la capacidad correcta, ¿cuánto pesa más o menos cada tubo y a qué distancia los moverías?”. Sin respuesta. Lun 14/12 11:15 am: “¿Es la única que tienen actualmente? … ¿Y sus equipos tienen algún tipo de garantía?”; 11:19-11:22 am se le respondió y se le mandó el enlace de grúas titán (nota: le compartió todo lo de esa categoría). Vie 11/12 1:37 pm escribió al asistente (se presentó como Mario Salazar, de Logmine, Durango): grúa industrial de 25 a 30 t para mover tubos de 30 m; el asistente le preguntó el peso de cada tubo. Lun 14/12 8:16-8:17 am se le escribió y se le dijo que hay una de 30 t en el patio de Cd. Juárez lista para entrega; 8:18-8:19 am: “Buen día mucho gusto… ¿tendrá fotos y especificaciones?”. Nota 8:21 am: cree que busca titán; se platica con él para ver qué necesita.",
       "mensaje": "Mario, ¿cómo vas? 👋 Si te queda más fácil, te marco 5 minutos y me platicas cómo es la maniobra de los tubos para mandarte las opciones que sí te sirvan 👌",
       "id": "b10",
@@ -135,10 +135,10 @@
     },
     {
       "id": "b11",
-      "prioridad": "rojo",
+      "prioridad": "ambar",
       "cliente": "Antonio Escobar",
       "unidad": "Titán 19 t (MH-91242)",
-      "accion": "El jue 10/12 se le marcó sin respuesta y 10:12 am se le escribió para platicar brevemente (nota 10:13 am). Espera su respuesta; vuelve a marcarle en la tarde.",
+      "accion": "Seguimiento enviado hoy 3:29 pm · Se le preguntó por WhatsApp a qué hora le queda la llamada para la titán de 19 t (nota 3:29 pm: mensaje para activar). Esperar respuesta.",
       "contexto": "El jue 10/12 10:12 am: “¿Tuviste oportunidad de revisar el equipo que te compartí? Te marqué pero no tuve respuesta…” (nota 10:13 am). Nota del mar 8/12 9:49 am: se le marcó y no contestó. Pidió llamada el jue 26/11 (“Si me marcas en estos momentos de favor”) y no se le ha localizado. El mar 1/12 12:54 pm se le ofreció una titán de 19 t (MH-91242) y se le preguntó si le funciona; sin respuesta. Si hoy no contesta, márcale. Notas en HighLevel: el mar 1/12: “si le marque en el momento que me dijo que le hablara, ya no nos ha dicho más. hoy le mandé una opción de una de 19 ton, espero su respuesta”.",
       "tipo": "esperar",
       "mensaje": "Antonio, ¿te marco en la tarde para lo de la titán de 19 t? Dime a qué hora te queda 👌",
@@ -147,10 +147,10 @@
     },
     {
       "id": "b12",
-      "prioridad": "rojo",
+      "prioridad": "ambar",
       "cliente": "Leopoldo Morales",
       "unidad": "Grúa articulada de 10 t",
-      "accion": "El jue 10/12 10:14 am se le escribió para agendar llamada al mediodía (nota: no ha contestado las otras). Márcale al mediodía; si no contesta, espera su respuesta al mensaje.",
+      "accion": "Seguimiento enviado hoy 3:31 pm · Se le avisó que se le marcó al mediodía y se le preguntó qué horario le queda mejor para hablar de la articulada de 10 t. Esperar respuesta.",
       "contexto": "El jue 10/12 10:14 am: “No hemos podido enlazarnos; ¿te marco hoy al mediodía para platicar de la grúa articulada de 10 toneladas que buscas?” (nota 10:14 am: mandé mensaje para agendar llamada ya que no ha contestado las otras). Marcado para llamada. El lun 30/11 se le escribió para quedar en una hora; el mié 2/12 se le marcó y a las 3:53 pm se le escribió para llamarle más tarde o hoy temprano. El mar 1/12 8:21 pm contestó con una nota de voz (escuchada el jue 3/12): dice que donde anda casi no tiene señal, que le llamemos ese día como a mediodía (o temprano en la mañana) porque va a andar ocupado, y que le cuentes de qué se trata. No le ofrezcas la MH-91315 (reservada) ni le menciones la MH-91363. Notas en HighLevel: el mar 1/12: “no me contestó el mensaje del jue 3/12, hoy le marque por telefono y tampoco me contestó, le dejé mensaje”. Revisado el mié 2/12 4:04 pm: en HighLevel no hay registro de la llamada de mediodía ni mensaje nuevo. El jue 3/12 7:53 am: sigue sin registro de llamada ni mensaje nuevo. El vie 4/12 8:59 am: sigue sin registro de llamada ni mensaje nuevo.",
       "tipo": "llamada",
       "mensaje": "Leopoldo, te marqué al mediodía. ¿A qué hora te queda mejor que te llame para lo de la articulada de 10 t?",
@@ -210,7 +210,7 @@
       "prioridad": "ambar",
       "cliente": "Luis Velasco (Agregados Montebello)",
       "unidad": "CAT 320CL (MH-91360)",
-      "accion": "Espera su respuesta · El jue 17/12 12:21 pm contestó al seguimiento: le interesa la 320CL pero aún no completa porque se sale de su presupuesto; más adelante sí quiere hacer negocio (nota 12:24 pm). Se le preguntó qué tanto se sale. Cuando diga su monto, busca opciones que entren ahí. Es de Cinthya; no ofrecer descuentos ni crédito.",
+      "accion": "Seguimiento enviado hoy 4:03 pm · Se le preguntó por WhatsApp si el equipo se sale mucho de su presupuesto (el jue 17/12 dijo que le interesa la 320CL pero aún no completa). Esperar su respuesta.",
       "contexto": "Jue 17/12 12:21-12:23 pm: respondió (imagen); “¿qué tanto se sale de tu presupuesto?”. Nota: “sí le interesa pero se sale de su presupuesto; más adelante sí quiere hacer negocio”. Vie 11/12 4:46 pm: “¿Pudiste ver el video? Si te queda alguna duda de la 320CL…”; 4:47 pm: mensaje para Josué enviado por error en este chat. El lun 7/12 4:40 pm se le mandó el video personalizado. Lo lleva Cinthya (indicación de Carel). Si contesta al video, pasarlo con Gabriel para cerrar. De dónde viene: el mié 2/12 6:30 am escribió “Ando analizando” y a las 8:25 am se le contestó; sin respuesta desde entonces. En la llamada del 27/11 pidió una 318 con kit de martillo en el mismo rango, pero la 320 le interesa si no sale otra. Tiene la cotización formal.",
       "tipo": "esperar",
       "mensaje": "Luis, sin presión 👌 Si me dices más o menos en cuánto andas pensando, te busco opciones de excavadora que entren ahí.",
@@ -353,7 +353,7 @@
       "id": "b29",
       "prioridad": "ambar",
       "cliente": "Jesús Velázquez",
-      "accion": "Nota del jue 10/12 4:41 pm: no contesta; marcarle hoy temprano y, si no contesta, cerrar. Márcale hoy temprano; si no contesta, cierra la oportunidad con nota.",
+      "accion": "Hoy 4:00 pm el sistema activó DnD tras envío de correo · Nota anterior (10/12): no contesta, intentar una última llamada o cerrar si ya no responde.",
       "contexto": "Nota jue 10/12 4:41 pm: “No contesta, hoy temprano marcar, si no contesta, cerrar”. El mar 8/12 11:10 am: “¿Pudiste ver las opciones que te mandé? Si alguna te late, te la cotizo puesta en Toluca con todo incluido.” Volvió a Seguimiento. El lun 7/12 4:55 pm se le mandaron fotos de varias opciones (nota 4:56 pm: “le mandé tres opciones de equipos, en espera de su respuesta”). Antes, 2:04 pm, se le ofrecieron articuladas similares cotizadas puestas en Toluca.",
       "tipo": "llamada",
       "mensaje": "Jesús, te marqué hace un rato. Si más adelante buscas la articulada, con gusto te la cotizo puesta en Toluca; aquí quedo 👋",
@@ -365,9 +365,9 @@
       "cliente": "José Audelio Camacho Ávila",
       "unidad": "Articulada HIAB",
       "tipo": "mensaje",
-      "accion": "Volvió a escribir hoy 1:56 pm desde anuncio de Instagram (“Hola, sigo interesado en una grúa. ¿Qué tienen disponible?”) · Contestarle hoy mismo retomando la articulada de 7 t que se le mandó el viernes 18/12 y preguntando qué capacidad y ciudad necesita para cotizarla.",
+      "accion": "Volvió a escribir hoy 1:56 pm (IG) · Se le marcó y escribió hoy 2:49–2:51 pm sin respuesta (nota 2:52 pm: volver a marcar más tarde). Reintentar llamada al cierre de hoy o mañana temprano para perfilar capacidad y ciudad.",
       "contexto": "Hoy lun 21/12 1:56 pm (cliente, anuncio IG): “Hola, sigo interesado en una grúa. ¿Qué tienen disponible?”. Vie 18/12 12:41 pm: se le envió ficha técnica y video de una articulada de 7 t ya cotizada (nota 12:54 pm: solo faltaría agregar flete mexicano si le interesa; no había contestado). Lun 14/12 8:26 am: pidió HIAB; se le mandaron opciones de 10-11 t.",
-      "mensaje": "¡Hola José Audelio! Qué gusto saber de ti de nuevo. El viernes te compartí una articulada de 7 toneladas con ficha y video, ¿alcanzaste a verla o andas buscando otra capacidad? Dime más o menos cuántas toneladas necesitas y para qué ciudad sería, y te paso opciones disponibles.",
+      "mensaje": "Hola José, te intenté marcar hace un rato para ver qué capacidad de grúa necesitas y en qué ciudad la ocupas. Avísame cuando tengas un chance y te marco rápido.",
       "id": "b30",
       "lead_id": "L6cd38518",
       "video": ""
@@ -548,6 +548,10 @@
     }
   ],
   "otros": [
+    {
+      "quien": "Movimientos desde las 2:00 pm (corte 4:05 pm)",
+      "texto": "Sin oportunidades nuevas ni cambios de etapa (89 en SCH). ¡Avances calientes!: Armando Ávila (b4, rojo, Negociación) contestó 3:31 pm que el miércoles le pagan y en cuanto caiga transfiere; se le propuso llamada de 5 min y apartar con un parcial hoy + el resto el miércoles. Gaspar Méndez (b8, rojo) recibió 2:35–2:39 pm precio final ($1,550,000 neto puesta en Hermosillo por la titán de 20 t), Constancia de Situación Fiscal, Portal Contribuyente, fotos y audios. Francisco Guzmán (b5, rojo) agradeció 3:09 pm mientras le conseguimos opción JLG. Seguimientos enviados hoy en la tarde: Víctor Manuel (b7, 3:04 pm), Carlos Miceli (b9, 3:05 pm), José Audelio (b30, 2:49–2:51 pm + llamada sin respuesta), Mario García (b10, 3:27 pm, pasa a ámbar), Antonio Escobar (b11, 3:29 pm, pasa a ámbar), Leopoldo Morales (b12, 3:31 pm, pasa a ámbar) y Luis Velasco (b17, 4:03 pm). Jesús Velázquez (b29): workflow activó DnD 4:00 pm."
+    },
     {
       "quien": "Movimientos desde las 11:05 am (corte 2:00 pm)",
       "texto": "1 oportunidad nueva en SCH (89 en total): Noel Jiménez Santiago (b40, verde; ya se le mandó mensaje 11:04 am para activarlo). Francisco Guzmán (b5, rojo): contestó 12:42–12:46 pm — el Genie 2017 le gustó pero se le eleva de presupuesto; tras nota de voz aceptó ver opción JLG (“Ok JLG”). José Audelio Camacho Ávila (b30, subió a rojo): volvió a escribir 1:56 pm por anuncio de IG preguntando qué grúas hay disponibles. Gaspar Méndez (b8, rojo): contestó 11:12 am “Más tarde le llamo”. Pablo Tovar (b6, rojo): seguimiento enviado por WA 12:13 pm (sin respuesta aún). Armando Ávila (b4, rojo): nota 12:13 pm, se le marcó 2 veces más sin respuesta."

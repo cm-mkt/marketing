@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-22T14:07-07:00",
+  "generado": "2026-12-22T16:04-07:00",
   "total": 157,
   "leads": [
     {
@@ -181,8 +181,8 @@
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "22 h",
-        "resumen": "Jue 17/12 9:48 am: “¿qué tipo de grúa estás buscando y para qué trabajo?” (sin respuesta)"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 2:53 pm: video por WhatsApp (previo: Jue 17/12 9:48 am: “¿qué tipo de grúa estás buscando y para qué trabajo?” (sin respuesta))"
       },
       "siguiente_accion": {
         "tipo": "esperar",
@@ -229,8 +229,8 @@
       "fuente": "",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "1 h",
-        "resumen": "Vie 18/12 12:38 pm: se le envió ficha técnica y video de articulada 7 t ya cotizada (pendiente flete mexicano si le interesa)"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 2:52 pm: video por WhatsApp (previo: Vie 18/12 12:38 pm: se le envió ficha técnica y video de articulada 7 t ya cotizada (pendiente flete mexicano si le interesa))"
       },
       "siguiente_accion": {
         "tipo": "esperar",
@@ -372,8 +372,8 @@
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "8 d",
-        "resumen": "Jue 10/12 4:42 pm: último mensaje (¿sigues buscando la plataforma para Querétaro?)"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 2:56 pm: video por WhatsApp (previo: Jue 10/12 4:42 pm: último mensaje (¿sigues buscando la plataforma para Querétaro?))"
       },
       "siguiente_accion": {
         "tipo": "llamada",
@@ -488,18 +488,18 @@
       "tipo": "Op",
       "etapa": "Seguimiento",
       "vendedor": "",
-      "equipo_buscado": "grúa articulada 8 t (obra eléctrica, maniobra de materiales, Oaxaca de Juárez)",
+      "equipo_buscado": "Elevador de tijera eléctrico 14 m (antes: grúa articulada 8 t, obra eléctrica, Oaxaca de Juárez)",
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "1 h",
-        "resumen": "Vie 18/12 12:44 pm: se le envió ficha técnica y video de articulada 7 t ya cotizada (pendiente flete mexicano si le interesa)"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 3:33 pm: tras el video (2:51 pm), Israel respondió 3:13 pm preguntando por elevador de tijera de 14 m eléctrico (se le mostró Genie GS4069DC 2016 de 40 pies, $16,000 USD en Houston, y a las 3:33 pm se le prometió mandarle opciones de 14 m)."
       },
       "siguiente_accion": {
-        "tipo": "esperar",
-        "prioridad": "ambar",
-        "por_que": "Espera su respuesta · Hoy vie 18/12 12:44 pm se le envió ficha técnica y video de una articulada de 7 t ya cotizada (nota 12:58 pm: solo faltaría agregar flete mexicano si le interesa). Espera su respuesta; si no contesta, seguimiento el lunes.",
-        "mensaje": "Qué tal Israel, ¿pudiste echarle un ojo a la ficha y al video de la articulada de 7 toneladas que te pasé? Si te late, dime y te la cotizo puesta en Oaxaca."
+        "tipo": "pedir_a_compras",
+        "prioridad": "rojo",
+        "por_que": "Promesa abierta hoy mar 22/12 3:33 pm · Respondió al video (2:51 pm) pidiendo elevador de tijera eléctrico de 14 m. Se le mostró Genie GS4069DC 2016 (40 pies, $16,000 USD en Houston) y se le dijo “dame un momento y te muestro opciones de 14 mts”. Buscar/mandar opciones de 14 m eléctrico hoy mismo (confirmar también si el GS4069DC se descarta).",
+        "mensaje": "Israel, aquí te comparto estas opciones de elevador de tijera eléctrico de 14 metros que encontré: [opciones 14 m]. ¿Alguna de estas te late para cotizártela puesta en tu obra?"
       },
       "comentario_previo": "",
       "llamar": false,
@@ -732,8 +732,8 @@
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "14 d",
-        "resumen": "El vie 4/12 10:15 am: ¿pudiste revisar los equipos? ¿más o menos qué traes en mente?"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 2:57 pm: video por WhatsApp (previo: El vie 4/12 10:15 am: ¿pudiste revisar los equipos? ¿más o menos qué traes en mente?)"
       },
       "siguiente_accion": {
         "tipo": "esperar",
@@ -780,8 +780,8 @@
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "1 h",
-        "resumen": "Vie 18/12 12:46 pm: se le envió ficha técnica y video de articulada 7 t ya cotizada (pendiente flete mexicano si le interesa)"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 2:51 pm: video por WhatsApp (previo: Vie 18/12 12:46 pm: se le envió ficha técnica y video de articulada 7 t ya cotizada (pendiente flete mexicano si le interesa))"
       },
       "siguiente_accion": {
         "tipo": "esperar",
@@ -804,8 +804,8 @@
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "17 d",
-        "resumen": "Hola, buen día. ¿Cuál de las tres articuladas te late más? Si me dices, te armo la cotización puesta"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 2:57 pm: video por WhatsApp (previo: Hola, buen día. ¿Cuál de las tres articuladas te late más? Si me dices, te armo la cotización puesta)"
       },
       "siguiente_accion": {
         "tipo": "esperar",
@@ -900,8 +900,8 @@
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "17 d",
-        "resumen": "y en nuestra plataforma tenemos algunas otras que tal vez te puedan interesar, [enlace]"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 2:58 pm: video por WhatsApp (previo: y en nuestra plataforma tenemos algunas otras que tal vez te puedan interesar, [enlace])"
       },
       "siguiente_accion": {
         "tipo": "esperar",
@@ -924,8 +924,8 @@
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "18 d",
-        "resumen": "por favor revísalas y hazme saber si te gustaría que te las cotizáramos"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 2:58 pm: video por WhatsApp (previo: por favor revísalas y hazme saber si te gustaría que te las cotizáramos)"
       },
       "siguiente_accion": {
         "tipo": "esperar",
@@ -948,8 +948,8 @@
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "1 h",
-        "resumen": "Vie 18/12 12:42 pm: se le envió ficha técnica y video de articulada 7 t ya cotizada (pendiente flete mexicano si le interesa)"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 2:52 pm: video por WhatsApp (previo: Vie 18/12 12:42 pm: se le envió ficha técnica y video de articulada 7 t ya cotizada (pendiente flete mexicano si le interesa))"
       },
       "siguiente_accion": {
         "tipo": "esperar",
@@ -1319,8 +1319,8 @@
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "9 d",
-        "resumen": "Mar 8/12 5:01 pm: le mandamos dos fotos más de opciones"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 2:56 pm: video por WhatsApp (previo: Mar 8/12 5:01 pm: le mandamos dos fotos más de opciones)"
       },
       "siguiente_accion": {
         "tipo": "mensaje",
@@ -1391,8 +1391,8 @@
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "8 d",
-        "resumen": "El jue 10/12 12:19 pm: “¿Pudiste ver las dos plataformas?”; se le intentó marcar sin respuesta"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 2:56 pm: video por WhatsApp (previo: El jue 10/12 12:19 pm: “¿Pudiste ver las dos plataformas?”; se le intentó marcar sin respuesta)"
       },
       "siguiente_accion": {
         "tipo": "esperar",
@@ -1535,8 +1535,8 @@
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "7 d",
-        "resumen": "Vie 11/12 8:54 am: “Cuéntanos qué equipo buscas (tipo y capacidad) y para dónde sería”"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 2:55 pm: video por WhatsApp (previo: Vie 11/12 8:54 am: “Cuéntanos qué equipo buscas (tipo y capacidad) y para dónde sería”)"
       },
       "siguiente_accion": {
         "tipo": "esperar",
@@ -1559,8 +1559,8 @@
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "7 d",
-        "resumen": "Vie 11/12 8:55 am: “Cuéntanos qué equipo buscas (tipo y capacidad) y para dónde sería”"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 2:55 pm: video por WhatsApp (previo: Vie 11/12 8:55 am: “Cuéntanos qué equipo buscas (tipo y capacidad) y para dónde sería”)"
       },
       "siguiente_accion": {
         "tipo": "esperar",
@@ -1583,8 +1583,8 @@
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "ayer",
-        "resumen": "Lun 21/12 3:59–4:00 pm: correo automático y DnD activado por workflow (último WA mar 8/12 sin respuesta)"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 2:56 pm: video por WhatsApp (previo: Lun 21/12 3:59–4:00 pm: correo automático y DnD activado por workflow (último WA mar 8/12 sin respuesta))"
       },
       "siguiente_accion": {
         "tipo": "llamada",
@@ -1655,8 +1655,8 @@
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "2 días",
-        "resumen": "Sáb 19/12 11:30 am: “Buenas tardes Juan Carlos, cómo estas? solamente para preguntarte si aún estas buscando equipo?” (nota: ya nunca contesta nada)"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 2:51 pm: video por WhatsApp (previo: Sáb 19/12 11:30 am: “Buenas tardes Juan Carlos, cómo estas? solamente para preguntarte si aún estas buscando equipo?” (nota: ya nunca contesta nada))"
       },
       "siguiente_accion": {
         "tipo": "esperar",
@@ -2111,8 +2111,8 @@
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "11 d",
-        "resumen": "El lun 7/12 2:07 pm: el trompo sigue disponible, ya está en el patio de México; ¿llamada?"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 2:57 pm: video por WhatsApp (previo: El lun 7/12 2:07 pm: el trompo sigue disponible, ya está en el patio de México; ¿llamada?)"
       },
       "siguiente_accion": {
         "tipo": "llamada",
@@ -2183,8 +2183,8 @@
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "7 d",
-        "resumen": "Vie 11/12 4:48 pm: “¿Alguna de las grúas que te mandé te funciona?”"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 2:54 pm: video por WhatsApp (previo: Vie 11/12 4:48 pm: “¿Alguna de las grúas que te mandé te funciona?”)"
       },
       "siguiente_accion": {
         "tipo": "esperar",
@@ -2735,8 +2735,8 @@
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "4 d",
-        "resumen": "Lun 14/12 11:10 am: “¿pudiste platicar con tu jefe?”"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 2:54 pm: video por WhatsApp (previo: Lun 14/12 11:10 am: “¿pudiste platicar con tu jefe?”)"
       },
       "siguiente_accion": {
         "tipo": "esperar",
@@ -2951,8 +2951,8 @@
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "25 d",
-        "resumen": "[video]"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 3:00 pm: video por WhatsApp (previo: [video])"
       },
       "siguiente_accion": {
         "tipo": "mensaje",
@@ -2999,8 +2999,8 @@
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "22 d",
-        "resumen": "Buenas tardes Saúl, tuviste oportunidad de revisar los equipos que te compartí? se acomodan a tu nec"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 2:59 pm: video por WhatsApp (previo: Buenas tardes Saúl, tuviste oportunidad de revisar los equipos que te compartí? se acomodan a tu nec)"
       },
       "siguiente_accion": {
         "tipo": "esperar",
@@ -3215,8 +3215,8 @@
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "8 d",
-        "resumen": "Jue 10/12 5:01 pm: “¿Alguna de las articuladas de la plataforma te sirve?”"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 2:55 pm: video por WhatsApp (previo: Jue 10/12 5:01 pm: “¿Alguna de las articuladas de la plataforma te sirve?”)"
       },
       "siguiente_accion": {
         "tipo": "esperar",
@@ -3287,8 +3287,8 @@
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "18 d",
-        "resumen": "Buen día. ¿Pudiste ver las opciones que te mandamos el viernes? Si alguna te interesa, te paso preci"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 2:59 pm: video por WhatsApp (previo: Buen día. ¿Pudiste ver las opciones que te mandamos el viernes? Si alguna te interesa, te paso preci)"
       },
       "siguiente_accion": {
         "tipo": "esperar",
@@ -3647,8 +3647,8 @@
       "fuente": "web",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "18 d",
-        "resumen": "Buen día. ¿Pudiste ver las opciones que te mandamos el viernes? Si alguna te interesa, te paso preci"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 2:59 pm: video por WhatsApp (previo: Buen día. ¿Pudiste ver las opciones que te mandamos el viernes? Si alguna te interesa, te paso preci)"
       },
       "siguiente_accion": {
         "tipo": "esperar",

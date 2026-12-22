@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-22",
-  "titulo_fecha": "Martes 22 de diciembre · actualizado 10:52 am",
+  "titulo_fecha": "Martes 22 de diciembre · actualizado 11:05 am",
   "acciones": [
     {
       "id": "b1",
@@ -54,10 +54,10 @@
       "prioridad": "rojo",
       "cliente": "Armando Ávila",
       "unidad": "Titán Terex 29–35 t · MH-91316 · Guadalajara",
-      "accion": "Justin presenta propuesta · Ayer lun 21/12 3:31 pm contestó: “el miércoles me pagan y en cuanto caiga t trasfiero”; a las 3:32–3:36 pm se le propuso llamada de 5 min y apartar con un parcial + el resto mañana miércoles 23. Hoy martes confirmar si deja parcial para apartar hoy o si cierra transferencia mañana miércoles.",
-      "contexto": "En Negociación. Ayer lun 21/12 3:31 pm escribió: “el miércoles me pagan y en cuanto caiga t trasfiero”. Mañana miércoles 23/12 es la fecha de pago. Confirmar si aparta hoy con parcial o mañana en cuanto caiga el pago; no presionar de más, mantener cercanía. Equipo: MH-91316 (titán en inventario).",
+      "accion": "Justin presenta propuesta · Hoy mar 22/12 9:43–9:47 am se le escribió para confirmar si deja un parcial hoy para asegurar el equipo (nota 9:44 am) o si espera a mañana miércoles 23 en cuanto le caiga el pago. Pendiente su respuesta hoy.",
+      "contexto": "En Negociación. Hoy mar 22/12 9:43–9:47 am (WA) se le preguntó si prefiere dejar un parcial hoy para apartar (o menos de $50k para bloquear el equipo) o esperar a mañana miércoles 23 que le pagan; nota 9:44 am confirma. Ayer lun 21/12 3:31 pm escribió: “el miércoles me pagan y en cuanto caiga t trasfiero”. Equipo: MH-91316 (titán en inventario).",
       "tipo": "llamada",
-      "mensaje": "¡Qué onda, Armando! Buen día. Nada más para confirmar que sigamos alineados con tu equipo: ¿prefieres dejar un parcial hoy para asegurar el apartado o te espero mañana miércoles en cuanto te caiga el pago?",
+      "mensaje": "¡Qué onda, Armando! Buen día. Nada más quedo al pendiente de lo que te escribí temprano: me avisas si te late apartar hoy con un parcial o si nos coordinamos mañana miércoles en cuanto te caiga el pago.",
       "video": "",
       "lead_id": "Laa4eaba2"
     },
@@ -66,8 +66,8 @@
       "prioridad": "rojo",
       "cliente": "Francisco Guzmán",
       "unidad": "Elevador articulado 60' diésel · Altamira, Tamps. ($400k–$550k MXN)",
-      "accion": "Pedir opción JLG a Compras (Validación de equipo) · Ayer lun 21/12 2:57 pm se le confirmó que en cuanto salgan opciones se las mandamos y 3:09 pm contestó “Ok muchas gracias”. Pedir a Compras elevador articulado 60' diésel JLG dentro de $400k–$550k MXN puesto en Altamira y mandárselo en cuanto salga.",
-      "contexto": "Hoy lun 21/12 12:46 pm (cliente): “Ok JLG” tras nota de voz enviada a las 12:45 pm. Antes 12:42 pm (cliente): “Está súper / Pero si se me eleva algo ..” al preguntarle qué le pareció el Genie 2017 (seguimiento enviado 12:17 pm, nota 12:18 pm). Sáb 19/12 12:00 pm: se le envió cotización y fotos del 2017 Genie Z60/37FE puesto y facturado en Altamira. Sáb 10:08 am: cuida buen estado de llantas y cero fugas. Vie 18/12: elevador mín. 60 pies articulado diésel, Altamira, presupuesto $400k–$550k MXN para todo; abierto a subasta con orientación.",
+      "accion": "Pedir opción JLG a Compras (Validación de equipo) · Hoy mar 22/12 10:20 am se le avisó que ya se están revisando opciones de JLG articulado de 60' dentro de su presupuesto puesto en Altamira. Falta conseguir la primera ficha con precio en Compras y mandársela.",
+      "contexto": "Hoy mar 22/12 10:20 am (WA): se le confirmó que ya estamos revisando opciones de JLG articulado de 60 pies dentro de su presupuesto ($400k–$550k MXN) puesto en Altamira. Ayer lun 21/12 12:46 pm (cliente): “Ok JLG” tras nota de voz enviada a las 12:45 pm. Antes 12:42 pm (cliente): “Está súper / Pero si se me eleva algo ..” al preguntarle qué le pareció el Genie 2017 (seguimiento enviado 12:17 pm, nota 12:18 pm). Sáb 19/12 12:00 pm: se le envió cotización y fotos del 2017 Genie Z60/37FE puesto y facturado en Altamira. Sáb 10:08 am: cuida buen estado de llantas y cero fugas. Vie 18/12: elevador mín. 60 pies articulado diésel, Altamira, presupuesto $400k–$550k MXN para todo; abierto a subasta con orientación.",
       "tipo": "pedir_a_compras",
       "mensaje": "Qué onda Francisco, ya estamos revisando opciones de JLG articulado de 60 pies dentro de tu presupuesto puesto en Altamira; en cuanto tenga la primera ficha con precio te la paso por acá.",
       "video": "",
@@ -78,8 +78,8 @@
       "prioridad": "rojo",
       "cliente": "Pablo Tovar",
       "unidad": "Articulada 7 t · Querétaro",
-      "accion": "Seguimiento enviado ayer lun 21/12 12:13 pm · Ya se le mandó WhatsApp preguntando si pudo revisar la cotización de la articulada puesta en Querétaro; si no contesta en la tarde, marcarle hoy como pidió el viernes.",
-      "contexto": "Hoy lun 21/12 12:13 pm (WA): “Hola Pablo, cómo estas? tuviste oportunidad de revisar? 😀” (sin respuesta aún). Nota vie 18/12 1:23 pm: “COTIZACION ENVIADA, DIJO QUE REVISARIA Y QUE LA PROXIMA SEMANA HABLARAMOS, MARCAR LUNES!”. Vie 1:33 pm (cliente): “Ok. Muchas gracias”. 1:10 pm: se le envió cotización puesta en Querétaro.",
+      "accion": "Seguimiento enviado hoy mar 22/12 10:27 am · Se le marcó rápido y se le dejó WhatsApp preguntando qué le pareció la cotización de la articulada puesta en Querétaro. Esperar respuesta hoy; si no contesta en la tarde, reintentar llamada.",
+      "contexto": "Hoy mar 22/12 10:27 am (WA): “Buenas tardes Pablo, te marqué rápido para ver qué te pareció la cotización de la articulada puesta en Querétaro. Cuando puedas me avisas y lo platicamos en 5 minutos.” Ayer lun 21/12 12:13 pm (WA): “Hola Pablo, cómo estas? tuviste oportunidad de revisar? 😀” (sin respuesta aún). Nota vie 18/12 1:23 pm: “COTIZACION ENVIADA, DIJO QUE REVISARIA Y QUE LA PROXIMA SEMANA HABLARAMOS, MARCAR LUNES!”. Vie 1:33 pm (cliente): “Ok. Muchas gracias”. 1:10 pm: se le envió cotización puesta en Querétaro.",
       "tipo": "llamada",
       "mensaje": "Buenas tardes Pablo, te marqué rápido para ver qué te pareció la cotización de la articulada puesta en Querétaro. Cuando puedas me avisas y lo platicamos en 5 minutos.",
       "video": "",
@@ -90,8 +90,8 @@
       "cliente": "Víctor Manuel (Acámbaro, Gto.)",
       "unidad": "Grúa articulada (levanta 1.5–2 ton, domos/postes) · Acámbaro, Gto.",
       "tipo": "llamar",
-      "accion": "Seguimiento enviado ayer 4:35 pm · Se le marcó dos veces sin respuesta (nota 4:37 pm) y se le mandó WhatsApp preguntando si pudo revisar el equipo cotizado y si vio que es un poco más económico. Esperar respuesta o intentar llamada breve hoy en la mañana.",
-      "contexto": "Ayer lun 21/12 3:04 pm primer seguimiento; 4:35 pm dos llamadas sin respuesta + WhatsApp: “Buenas tardes Víctor, te marqué para ver si pudiste revisar el equipo que te mandé, tuviste chance? / miraste que es un poco mas economico?”. Nota 4:37 pm confirma. Articulada de 6.7 t (Cotización formal).",
+      "accion": "Seguimiento enviado hoy mar 22/12 9:41 am · Se le volvió a marcar hoy sin respuesta (nota 9:42 am) y se le dejó mensaje para retomar más tarde. Reintentar llamada en la tarde.",
+      "contexto": "Hoy mar 22/12 9:41 am (WA) y nota 9:42 am: se le marcó sin respuesta y se le dejó mensaje preguntando si pudo ver la opción más económica. Ayer lun 21/12 3:04 pm primer seguimiento; 4:35 pm dos llamadas sin respuesta + WhatsApp: “Buenas tardes Víctor, te marqué para ver si pudiste revisar el equipo que te mandé, tuviste chance? / miraste que es un poco mas economico?”. Nota 4:37 pm confirma. Articulada de 6.7 t (Cotización formal).",
       "mensaje": "Buen día Víctor, ayer te marqué pero no alcanzamos a coincidir. ¿Pudiste echarle un ojo a la opción más económica que te mandé? Cuando tengas 2 minutos me dices y lo revisamos.",
       "id": "b7",
       "lead_id": "L716442a8",
@@ -150,10 +150,10 @@
       "prioridad": "ambar",
       "cliente": "Morales",
       "unidad": "Articulada · presupuesto tope $1M MXN · Santa Ana Chiautempan, Tlaxcala",
-      "accion": "Espera su respuesta · Ayer lun 21/12 4:56–4:57 pm se le envió cotización puesta en Tlaxcala de la que le había gustado (MH-91408, PDF Comparativas-selection.pdf). Darle espacio hoy y solo retomar si no contesta en la tarde.",
-      "contexto": "Nota lun 21/12 4:09 pm: pendiente enviarle cotizada puesta en Tlaxcala MH-91408. A las 4:56–4:57 pm se le envió el PDF Comparativas-selection.pdf con mensaje: “Jesús buenas tardes, esta que te había gustado sigue disponible mira / Así te quedaría puesta en Tlaxcala, qué te parece?”. Nota previa (18/12): tiene tope de $1M MXN.",
+      "accion": "Ya respondió hoy mar 22/12 (8:29–8:53 am) · Confirmó que la entrega en Tlaxcala está bien (preguntó si hay sucursal en Querétaro y se le aclaró que no, oficinas en San Luis) y dijo que lo revisará con sus socios para confirmar esta semana. Dar seguimiento a fin de semana o próxima semana si no avisa.",
+      "contexto": "Hoy mar 22/12 8:26–8:53 am (WA): preguntó si hay sucursal en Querétaro y se le explicó la cobertura con oficinas en San Luis; confirmó que la cotización puesta en Tlaxcala (MH-91408) está bien y dijo: “Déjame pasar el dato con los socios y le confirmo en esta semana”. Nota 9:27 am confirma. Ayer lun 21/12 4:56–4:57 pm se le envió Comparativas-selection.pdf. Tope previo: $1M MXN.",
       "tipo": "esperar",
-      "mensaje": "Buen día Jesús, ¿pudiste revisar el PDF con el precio puesto en Tlaxcala que te mandé ayer? Me dices qué te parece o si ajustamos algo.",
+      "mensaje": "Hola Jesús, aquí sigo al pendiente para cuando lo platiques con tus socios. Si surge cualquier duda de la cotización puesta en Tlaxcala o de la logística, me dices con confianza.",
       "video": "",
       "lead_id": "L79f5e0ba"
     },
@@ -198,10 +198,10 @@
       "prioridad": "ambar",
       "cliente": "Luis Velasco (Agregados Montebello)",
       "unidad": "CAT 320CL (MH-91360)",
-      "accion": "Seguimiento enviado ayer 4:03 pm · Se le preguntó por WhatsApp si el equipo se sale mucho de su presupuesto. Esperar su respuesta hoy (lead de Cinthya).",
-      "contexto": "Jue 17/12 12:21-12:23 pm: respondió (imagen); “¿qué tanto se sale de tu presupuesto?”. Nota: “sí le interesa pero se sale de su presupuesto; más adelante sí quiere hacer negocio”. Vie 11/12 4:46 pm: “¿Pudiste ver el video? Si te queda alguna duda de la 320CL…”; 4:47 pm: mensaje para Josué enviado por error en este chat. El lun 7/12 4:40 pm se le mandó el video personalizado. Lo lleva Cinthya (indicación de Carel). Si contesta al video, pasarlo con Gabriel para cerrar. De dónde viene: el mié 2/12 6:30 am escribió “Ando analizando” y a las 8:25 am se le contestó; sin respuesta desde entonces. En la llamada del 27/11 pidió una 318 con kit de martillo en el mismo rango, pero la 320 le interesa si no sale otra. Tiene la cotización formal.",
-      "tipo": "esperar",
-      "mensaje": "Luis, sin presión 👌 Si me dices más o menos en cuánto andas pensando, te busco opciones de excavadora que entren ahí.",
+      "accion": "Pedir nueva búsqueda a Compras · Hoy mar 22/12 10:06–10:14 am respondió con video y foto: tiene $1,200,000 MXN disponibles, ya compró trituradora y ocupa excavadora con kit de martillo para desbaste de cerro (dijo que ahorrará otro poco y avisa). A las 10:17 am se le confirmó nueva búsqueda; abrir búsqueda en Compras y compartirle opciones en cuanto salgan. Lead de Cinthya; si avanza a cierre, pasar con Gabriel.",
+      "contexto": "Hoy mar 22/12 10:06–10:17 am (WA, mandó video y foto) y nota 10:15 am: “Solo tengo 1.200 / Mire voy a ahorrar otro poco y ya le aviso / Si vamos a ocupar la excavadora es que compramos trituradora / ocupamos con kit de martillo”. Se le confirmó nueva búsqueda alrededor de $1.2M MXN. Jue 17/12 12:21-12:23 pm: respondió (imagen); “¿qué tanto se sale de tu presupuesto?”. Nota: “sí le interesa pero se sale de su presupuesto; más adelante sí quiere hacer negocio”. Vie 11/12 4:46 pm: “¿Pudiste ver el video? Si te queda alguna duda de la 320CL…”; 4:47 pm: mensaje para Josué enviado por error en este chat. El lun 7/12 4:40 pm se le mandó el video personalizado. Lo lleva Cinthya (indicación de Carel). Si contesta al video, pasarlo con Gabriel para cerrar. De dónde viene: el mié 2/12 6:30 am escribió “Ando analizando” y a las 8:25 am se le contestó; sin respuesta desde entonces. En la llamada del 27/11 pidió una 318 con kit de martillo en el mismo rango, pero la 320 le interesa si no sale otra. Tiene la cotización formal.",
+      "tipo": "pedir_a_compras",
+      "mensaje": "Qué onda Luis, ya traigo activa la búsqueda de la excavadora con kit de martillo cerca de tu presupuesto de $1.2M. En cuanto me salgan opciones firmes te las mando para que las revises con calma.",
       "video": "",
       "lead_id": "L4c20d8d2"
     },
@@ -365,10 +365,10 @@
       "prioridad": "ambar",
       "cliente": "Miguel Salgura",
       "unidad": "Grúa · Interés validado",
-      "accion": "Marcar hoy después de la 1:00 pm · Ayer lun 21/12 9:33 am se le mandó seguimiento por WhatsApp preguntando cuándo pueden platicar de los equipos que revisó con su esposa; nota indica marcarle hoy después de la 1:00 pm.",
-      "contexto": "Hoy lun 21/12 9:34 am (nota): “LE MANDE MSJ DE SEGUIMIENTO HOY DESPUES DE LA 1 LE MARCO”. Lun 21/12 9:33 am (WA): “Buenos días Miguel, bonito inicio de semana. Estoy atenta, cuando podemos platicar de los equipos que te compartí?”. Nota sáb 19/12 10:51 am: ya revisó los equipos y se los pasó a su esposa para revisarlos a detalle; traía mucho trabajo y quedó de confirmar durante la semana.",
+      "accion": "Seguimiento enviado hoy mar 22/12 9:57 am · Se le marcó dos veces sin respuesta (nota 9:56 am) y se le dejó WhatsApp pidiendo unos minutos para platicar de los equipos. Esperar su respuesta hoy o reintentar llamada en la tarde.",
+      "contexto": "Hoy mar 22/12 9:56 am (nota): “MARQUE DOS VECES Y NO CONTESTA, DEJE MSJ”. 9:57 am (WA): le pidió avisar cuándo tiene unos minutos para platicar. Ayer lun 21/12 9:34 am (nota): “LE MANDE MSJ DE SEGUIMIENTO HOY DESPUES DE LA 1 LE MARCO”. Lun 21/12 9:33 am (WA): “Buenos días Miguel, bonito inicio de semana. Estoy atenta, cuando podemos platicar de los equipos que te compartí?”. Nota sáb 19/12 10:51 am: ya revisó los equipos y se los pasó a su esposa para revisarlos a detalle; traía mucho trabajo y quedó de confirmar durante la semana.",
       "tipo": "llamada",
-      "mensaje": "Qué tal Miguel, te marco rápido para ver si ya pudieron echarle un ojo con calma a los equipos y si tienen alguna duda que les pueda aclarar.",
+      "mensaje": "Qué tal Miguel, sigo al pendiente cuando tengas un chance para platicar de los equipos que revisaron con tu esposa y resolver cualquier duda.",
       "video": "",
       "lead_id": "L0eeeecad"
     },
@@ -536,6 +536,10 @@
     }
   ],
   "otros": [
+    {
+      "quien": "Movimientos desde las 10:52 am (corte 11:05 am)",
+      "texto": "Se incorporan los mensajes y notas de la mañana del mar 22/12 (88 abiertas en SCH, sin oportunidades nuevas ni cambios de etapa). Reactivación destacada: Luis Velasco / Agregados Montebello (b17, ámbar) respondió 10:06–10:14 am con video y foto ($1.2M MXN disponibles, compró trituradora, ocupa excavadora con kit de martillo) y pasa a pedir nueva búsqueda a Compras. Jesús Morales (b13, ámbar) respondió 8:29–8:53 am confirmando entrega en Tlaxcala y revisará con socios esta semana. Seguimientos enviados hoy: Armando Ávila (b4, rojo, 9:43–9:47 am), Víctor Manuel Acámbaro (b7, rojo, 9:41 am + llamada), Miguel Salgura (b31, ámbar, 9:57 am + 2 llamadas), Francisco Guzmán (b5, rojo, 10:20 am) y Pablo Tovar (b6, rojo, 10:27 am + llamada)."
+    },
     {
       "quien": "Movimientos desde el mar 22/12 7:55 am (corte 10:52 am)",
       "texto": "Una oportunidad salió de SCH y pasó a Ventas (88 abiertas en SCH). Armando Ávila (b4, rojo) queda como la única en Negociación; mañana miércoles 23 le pagan. El resto del tablero sigue igual que en el corte de las 7:55 am."

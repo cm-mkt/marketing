@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-22T10:52-07:00",
+  "generado": "2026-12-22T11:05-07:00",
   "total": 157,
   "leads": [
     {
@@ -36,14 +36,14 @@
       "equipo_buscado": "Elevador articulado mín. 60 pies diésel · Altamira, Tamps. · Presupuesto $400k–$550k MXN para todo (abierto a subasta con orientación; cuida llantas y cero fugas)",
       "fuente": "campaña",
       "ultimo_mensaje": {
-        "quien": "cliente",
-        "hace": "ayer",
-        "resumen": "Lun 21/12 3:09 pm: “Ok muchas gracias” (2:57 pm se le confirmó que le mandaremos opciones JLG en cuanto salgan)"
+        "quien": "nosotros",
+        "hace": "hoy",
+        "resumen": "Mar 22/12 10:20 am (WA): se le confirmó que ya se revisan opciones de JLG articulado de 60' dentro de su presupuesto puesto en Altamira."
       },
       "siguiente_accion": {
         "tipo": "pedir_a_compras",
         "prioridad": "rojo",
-        "por_que": "Pedir opción JLG a Compras (Validación de equipo) · Ayer lun 21/12 2:57 pm se le confirmó que en cuanto salgan opciones se las mandamos y 3:09 pm contestó “Ok muchas gracias”. Pedir a Compras elevador articulado 60' diésel JLG dentro de $400k–$550k MXN puesto en Altamira y mandárselo en cuanto salga.",
+        "por_que": "Pedir opción JLG a Compras (Validación de equipo) · Hoy mar 22/12 10:20 am se le avisó que ya se están revisando opciones de JLG articulado de 60' dentro de su presupuesto puesto en Altamira. Falta conseguir la primera ficha con precio en Compras y mandársela.",
         "mensaje": "Qué onda Francisco, ya estamos revisando opciones de JLG articulado de 60 pies dentro de tu presupuesto puesto en Altamira; en cuanto tenga la primera ficha con precio te la paso por acá."
       },
       "comentario_previo": "Nota vie 18/12 4:27 pm: elevador min 60 pies articulado diesel, Altamira Tamaulipas, $400k–$550k pesos para todo. Sáb 10:08 am pidió cuidar buen estado de llantas y cero fugas.",
@@ -61,13 +61,13 @@
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "ayer",
-        "resumen": "Lun 21/12 4:35 pm: 2 llamadas sin respuesta (nota 4:37 pm) y WhatsApp preguntando si revisó el equipo cotizado y si vio que es un poco más económico."
+        "hace": "hoy",
+        "resumen": "Mar 22/12 9:41 am (WA + nota 9:42 am): se le volvió a marcar sin respuesta y se le dejó mensaje para retomar más tarde."
       },
       "siguiente_accion": {
         "tipo": "llamar",
         "prioridad": "rojo",
-        "por_que": "Seguimiento enviado ayer 4:35 pm · Se le marcó dos veces sin respuesta (nota 4:37 pm) y se le mandó WhatsApp preguntando si pudo revisar el equipo cotizado y si vio que es un poco más económico. Esperar respuesta o intentar llamada breve hoy en la mañana.",
+        "por_que": "Seguimiento enviado hoy mar 22/12 9:41 am · Se le volvió a marcar hoy sin respuesta (nota 9:42 am) y se le dejó mensaje para retomar más tarde. Reintentar llamada en la tarde.",
         "mensaje": "Buen día Víctor, ayer te marqué pero no alcanzamos a coincidir. ¿Pudiste echarle un ojo a la opción más económica que te mandé? Cuando tengas 2 minutos me dices y lo revisamos."
       },
       "comentario_previo": "",
@@ -109,14 +109,14 @@
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "ayer",
-        "resumen": "Lun 21/12 9:33 am: “Buenos días Miguel, bonito inicio de semana. Estoy atenta, cuando podemos platicar de los equipos que te compartí?” · Nota 9:34 am: hoy después de la 1:00 pm se le marca"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 9:57 am (WA + nota 9:56 am): dos llamadas sin respuesta; se le dejó mensaje pidiendo unos minutos para platicar."
       },
       "siguiente_accion": {
         "tipo": "llamada",
         "prioridad": "ambar",
-        "por_que": "Marcar hoy después de la 1:00 pm · Ayer lun 21/12 9:33 am se le mandó seguimiento por WhatsApp preguntando cuándo pueden platicar de los equipos que revisó con su esposa; nota indica marcarle hoy después de la 1:00 pm.",
-        "mensaje": "Qué tal Miguel, te marco rápido para ver si ya pudieron echarle un ojo con calma a los equipos y si tienen alguna duda que les pueda aclarar."
+        "por_que": "Seguimiento enviado hoy mar 22/12 9:57 am · Se le marcó dos veces sin respuesta (nota 9:56 am) y se le dejó WhatsApp pidiendo unos minutos para platicar de los equipos. Esperar su respuesta hoy o reintentar llamada en la tarde.",
+        "mensaje": "Qué tal Miguel, sigo al pendiente cuando tengas un chance para platicar de los equipos que revisaron con tu esposa y resolver cualquier duda."
       },
       "comentario_previo": "",
       "llamar": true,
@@ -299,15 +299,15 @@
       "equipo_buscado": "grúa articulada sobre plataforma (3 t a 5-6 m, galones, Palenque)",
       "fuente": "campaña",
       "ultimo_mensaje": {
-        "quien": "nosotros",
-        "hace": "ayer",
-        "resumen": "Lun 21/12 4:56–4:57 pm se le envió Comparativas-selection.pdf (MH-91408 puesta en Tlaxcala): “esta que te había gustado sigue disponible mira / Así te quedaría puesta en Tlaxcala, qué te parece?”."
+        "quien": "cliente",
+        "hace": "hoy",
+        "resumen": "Mar 22/12 8:51–8:53 am: confirmó Tlaxcala y dijo que lo pasará con sus socios para confirmar esta semana (“Gracias por el apoyo / Gracias”). Nota 9:27 am confirma."
       },
       "siguiente_accion": {
         "tipo": "esperar",
         "prioridad": "ambar",
-        "por_que": "Espera su respuesta · Ayer lun 21/12 4:56–4:57 pm se le envió cotización puesta en Tlaxcala de la que le había gustado (MH-91408, PDF Comparativas-selection.pdf). Darle espacio hoy y solo retomar si no contesta en la tarde.",
-        "mensaje": "Buen día Jesús, ¿pudiste revisar el PDF con el precio puesto en Tlaxcala que te mandé ayer? Me dices qué te parece o si ajustamos algo."
+        "por_que": "Ya respondió hoy mar 22/12 (8:29–8:53 am) · Confirmó que la entrega en Tlaxcala está bien (preguntó si hay sucursal en Querétaro y se le aclaró que no, oficinas en San Luis) y dijo que lo revisará con sus socios para confirmar esta semana. Dar seguimiento a fin de semana o próxima semana si no avisa.",
+        "mensaje": "Hola Jesús, aquí sigo al pendiente para cuando lo platiques con tus socios. Si surge cualquier duda de la cotización puesta en Tlaxcala o de la logística, me dices con confianza."
       },
       "comentario_previo": "",
       "llamar": false,
@@ -444,13 +444,13 @@
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "ayer",
-        "resumen": "Lun 21/12 12:13 pm: “Hola Pablo, cómo estas? tuviste oportunidad de revisar? 😀” (sin respuesta aún)"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 10:27 am (WA): se le dejó mensaje tras llamada preguntando qué le pareció la cotización de la articulada puesta en Querétaro."
       },
       "siguiente_accion": {
         "tipo": "llamada",
         "prioridad": "rojo",
-        "por_que": "Seguimiento enviado ayer lun 21/12 12:13 pm · Ya se le mandó WhatsApp preguntando si pudo revisar la cotización de la articulada puesta en Querétaro; si no contesta en la tarde, marcarle hoy como pidió el viernes.",
+        "por_que": "Seguimiento enviado hoy mar 22/12 10:27 am · Se le marcó rápido y se le dejó WhatsApp preguntando qué le pareció la cotización de la articulada puesta en Querétaro. Esperar respuesta hoy; si no contesta en la tarde, reintentar llamada.",
         "mensaje": "Buenas tardes Pablo, te marqué rápido para ver qué te pareció la cotización de la articulada puesta en Querétaro. Cuando puedas me avisas y lo platicamos en 5 minutos."
       },
       "comentario_previo": "",
@@ -1343,14 +1343,14 @@
       "fuente": "web",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "ayer",
-        "resumen": "Lun 21/12 4:03 pm: “Hola Luis cómo estas? el equipo se sale mucho de tu presupuesto?”."
+        "hace": "hoy",
+        "resumen": "Mar 22/12 10:06–10:17 am: cliente respondió con video y foto ($1.2M MXN disponibles, compró trituradora, ocupa excavadora con kit de martillo); se le confirmó nueva búsqueda (nota 10:15 am)."
       },
       "siguiente_accion": {
-        "tipo": "esperar",
+        "tipo": "pedir_a_compras",
         "prioridad": "ambar",
-        "por_que": "Seguimiento enviado ayer lun 21/12 4:03 pm · Se le preguntó por WhatsApp si el equipo se sale mucho de su presupuesto (el jue 17/12 dijo que le interesa la 320CL pero aún no completa). Esperar su respuesta.",
-        "mensaje": "Luis, sin presión 👌 Si me dices más o menos en cuánto andas pensando, te busco opciones de excavadora que entren ahí."
+        "por_que": "Pedir nueva búsqueda a Compras · Hoy mar 22/12 10:06–10:14 am respondió con video y foto: tiene $1,200,000 MXN disponibles, ya compró trituradora y ocupa excavadora con kit de martillo para desbaste de cerro (dijo que ahorrará otro poco y avisa). A las 10:17 am se le confirmó nueva búsqueda; abrir búsqueda en Compras y compartirle opciones en cuanto salgan. Lead de Cinthya; si avanza a cierre, pasar con Gabriel.",
+        "mensaje": "Qué onda Luis, ya traigo activa la búsqueda de la excavadora con kit de martillo cerca de tu presupuesto de $1.2M. En cuanto me salgan opciones firmes te las mando para que las revises con calma."
       },
       "comentario_previo": "Entró directo de la pag, por una excavadora, pide cotización",
       "llamar": false,
@@ -3359,14 +3359,14 @@
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "ayer",
-        "resumen": "Lun 21/12 3:31 pm contestó: “el miércoles me pagan y en cuanto caiga t trasfiero” · 3:32–3:36 pm se le propuso llamada de 5 min y opción de reservar con un parcial hoy y el resto el miércoles"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 9:43–9:47 am (WA + nota 9:44 am): se le preguntó si deja un parcial hoy para asegurar el equipo o si espera a mañana miércoles 23 que le pagan."
       },
       "siguiente_accion": {
         "tipo": "llamada",
         "prioridad": "rojo",
-        "por_que": "Justin presenta propuesta · Ayer lun 21/12 3:31 pm contestó: “el miércoles me pagan y en cuanto caiga t trasfiero”; a las 3:32–3:36 pm se le propuso llamada de 5 min y apartar con un parcial + el resto mañana miércoles 23. Hoy martes confirmar si deja parcial para apartar hoy o si cierra transferencia mañana miércoles.",
-        "mensaje": "¡Qué onda, Armando! Buen día. Nada más para confirmar que sigamos alineados con tu equipo: ¿prefieres dejar un parcial hoy para asegurar el apartado o te espero mañana miércoles en cuanto te caiga el pago?"
+        "por_que": "Justin presenta propuesta · Hoy mar 22/12 9:43–9:47 am se le escribió para confirmar si deja un parcial hoy para asegurar el equipo (nota 9:44 am) o si espera a mañana miércoles 23 en cuanto le caiga el pago. Pendiente su respuesta hoy.",
+        "mensaje": "¡Qué onda, Armando! Buen día. Nada más quedo al pendiente de lo que te escribí temprano: me avisas si te late apartar hoy con un parcial o si nos coordinamos mañana miércoles en cuanto te caiga el pago."
       },
       "comentario_previo": "batalloso para contestar, pendiente recibir y enviar opciones",
       "llamar": true,

@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-22T11:05-07:00",
+  "generado": "2026-12-22T14:07-07:00",
   "semana": {
     "inicio": "2026-12-14",
     "fin": "2026-12-18",
@@ -111,7 +111,7 @@
     },
     {
       "etapa": "Seguimiento",
-      "cantidad": 41
+      "cantidad": 40
     },
     {
       "etapa": "Interés validado",
@@ -135,7 +135,7 @@
     },
     {
       "etapa": "Compra Largo Plazo",
-      "cantidad": 1
+      "cantidad": 2
     },
     {
       "etapa": "No oportunidad",

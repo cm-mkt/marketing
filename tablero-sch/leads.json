@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-22T11:05-07:00",
+  "generado": "2026-12-22T14:07-07:00",
   "total": 157,
   "leads": [
     {
@@ -13,8 +13,8 @@
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "ayer",
-        "resumen": "Lun 21/12 11:04 am: se le preguntó qué equipo tiene en mente y si alguna de las opciones le gustó (dom 20/12 10:47 pm escribió por anuncio FB; nota 11:05 am: mensaje enviado para activarlo)"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 1:08 pm: video por WhatsApp (previo: Lun 21/12 11:04 am: se le preguntó qué equipo tiene en mente y si alguna de las opciones le gustó (dom 20/12 10:47 pm escribió por anuncio FB; nota 11:05 am: mensaje enviado para activarlo))"
       },
       "siguiente_accion": {
         "tipo": "esperar",
@@ -38,7 +38,7 @@
       "ultimo_mensaje": {
         "quien": "nosotros",
         "hace": "hoy",
-        "resumen": "Mar 22/12 10:20 am (WA): se le confirmó que ya se revisan opciones de JLG articulado de 60' dentro de su presupuesto puesto en Altamira."
+        "resumen": "Mar 22/12 1:05 pm: video por WhatsApp (previo: Mar 22/12 10:20 am (WA): se le confirmó que ya se revisan opciones de JLG articulado de 60' dentro de su presupuesto puesto en Altamira.)"
       },
       "siguiente_accion": {
         "tipo": "pedir_a_compras",
@@ -62,7 +62,7 @@
       "ultimo_mensaje": {
         "quien": "nosotros",
         "hace": "hoy",
-        "resumen": "Mar 22/12 9:41 am (WA + nota 9:42 am): se le volvió a marcar sin respuesta y se le dejó mensaje para retomar más tarde."
+        "resumen": "Mar 22/12 1:06 pm: video por WhatsApp (previo: Mar 22/12 9:41 am (WA + nota 9:42 am): se le volvió a marcar sin respuesta y se le dejó mensaje para retomar más tarde.)"
       },
       "siguiente_accion": {
         "tipo": "llamar",
@@ -85,8 +85,8 @@
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "ayer",
-        "resumen": "Lun 21/12 4:15 pm: mensaje de activación (“Hola Bernardo, cómo estas? quieres revisar más opciones de equipo?”, nota 4:16 pm)."
+        "hace": "hoy",
+        "resumen": "Mar 22/12 1:08 pm: video por WhatsApp (previo: Lun 21/12 4:15 pm: mensaje de activación (“Hola Bernardo, cómo estas? quieres revisar más opciones de equipo?”, nota 4:16 pm).)"
       },
       "siguiente_accion": {
         "tipo": "esperar",
@@ -110,7 +110,7 @@
       "ultimo_mensaje": {
         "quien": "nosotros",
         "hace": "hoy",
-        "resumen": "Mar 22/12 9:57 am (WA + nota 9:56 am): dos llamadas sin respuesta; se le dejó mensaje pidiendo unos minutos para platicar."
+        "resumen": "Mar 22/12 1:05 pm: video por WhatsApp (previo: Mar 22/12 9:57 am (WA + nota 9:56 am): dos llamadas sin respuesta; se le dejó mensaje pidiendo unos minutos para platicar.)"
       },
       "siguiente_accion": {
         "tipo": "llamada",
@@ -133,13 +133,13 @@
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "ayer",
-        "resumen": "Lun 21/12 3:27 pm: “Mario, ¿cómo vas? Si te queda más fácil, te marco 5 minutos y me platicas cómo es la maniobra de los tubos...” (nota 3:28 pm)"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 1:09 pm: video por WhatsApp (previo 11:39 am: se le marcó sin respuesta y se dejaron dos WhatsApp preguntando si aún busca o quiere ver más opciones)"
       },
       "siguiente_accion": {
         "tipo": "esperar",
         "prioridad": "ambar",
-        "por_que": "Seguimiento enviado ayer lun 21/12 3:27 pm · Se le escribió por WhatsApp ofreciendo llamada de 5 min para ver la maniobra de los tubos (nota 3:28 pm: mensaje para activar). Esperar su respuesta.",
+        "por_que": "Seguimiento enviado hoy mar 22/12 11:39 am + video 1:09 pm · Se le marcó sin respuesta y se le dejaron dos WhatsApp preguntando si aún está buscando y si quiere ver más opciones. Esperar respuesta.",
         "mensaje": "Mario, ¿cómo vas? 👋 Si te queda más fácil, te marco 5 minutos y me platicas cómo es la maniobra de los tubos para mandarte las opciones que sí te sirvan 👌"
       },
       "comentario_previo": "",
@@ -157,8 +157,8 @@
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "ayer",
-        "resumen": "Lun 21/12 2:49–2:51 pm: se le preguntó si la opción le sirve y se le avisó que le marcamos (nota 2:52 pm: no contesta, volver a marcar más tarde)"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 1:08 pm: video por WhatsApp (previo: Lun 21/12 2:49–2:51 pm: se le preguntó si la opción le sirve y se le avisó que le marcamos (nota 2:52 pm: no contesta, volver a marcar más tarde))"
       },
       "siguiente_accion": {
         "tipo": "llamada",
@@ -324,8 +324,8 @@
       "fuente": "web",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "4 d",
-        "resumen": "Lun 14/12 11:07 am: Case 2021 y CAT 2022 + “¿qué año y aditamentos tienes en mente?”"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 1:13 pm: video por WhatsApp (previo: Lun 14/12 11:07 am: Case 2021 y CAT 2022 + “¿qué año y aditamentos tienes en mente?”)"
       },
       "siguiente_accion": {
         "tipo": "esperar",
@@ -396,8 +396,8 @@
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "1 h",
-        "resumen": "Vie 18/12 12:48 pm: se le envió ficha técnica y video de articulada 7 t ya cotizada (pendiente flete mexicano si le interesa)"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 1:12 pm: video por WhatsApp (previo: Vie 18/12 12:48 pm: se le envió ficha técnica y video de articulada 7 t ya cotizada (pendiente flete mexicano si le interesa))"
       },
       "siguiente_accion": {
         "tipo": "esperar",
@@ -420,8 +420,8 @@
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "1 h 30 min",
-        "resumen": "Vie 18/12 2:31 pm: se le confirmó “muy bien, quedo al pendiente entonces!!” tras avisar (1:45 pm) que compartirá la ficha de la articulada 7 t con su equipo"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 1:10 pm: video por WhatsApp (previo: Vie 18/12 2:31 pm: se le confirmó “muy bien, quedo al pendiente entonces!!” tras avisar (1:45 pm) que compartirá la ficha de la articulada 7 t con su equipo)"
       },
       "siguiente_accion": {
         "tipo": "esperar",
@@ -445,7 +445,7 @@
       "ultimo_mensaje": {
         "quien": "nosotros",
         "hace": "hoy",
-        "resumen": "Mar 22/12 10:27 am (WA): se le dejó mensaje tras llamada preguntando qué le pareció la cotización de la articulada puesta en Querétaro."
+        "resumen": "Mar 22/12 1:00 pm: video por WhatsApp (previo: Mar 22/12 10:27 am (WA): se le dejó mensaje tras llamada preguntando qué le pareció la cotización de la articulada puesta en Querétaro.)"
       },
       "siguiente_accion": {
         "tipo": "llamada",
@@ -564,13 +564,13 @@
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "ayer",
-        "resumen": "Lun 21/12 3:05 pm: “¿Cómo viste la cotización puesta en Tuxtla, Carlos? Si quieres revisamos cualquier detalle o te marco un minutito para platicarla.”"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 1:07 pm: video por WhatsApp (previo 11:32 am: se le marcó sin respuesta y se dejó WhatsApp preguntando si pudo revisar la cotización; nota 11:33 am)"
       },
       "siguiente_accion": {
-        "tipo": "llamada",
+        "tipo": "esperar",
         "prioridad": "rojo",
-        "por_que": "Seguimiento enviado ayer lun 21/12 3:05 pm · Se le volvió a preguntar por WhatsApp cómo vio la cotización puesta en Tuxtla (enviada vie 18/12) y se ofreció llamada breve. Esperar respuesta; si no contesta, marcarle mañana temprano.",
+        "por_que": "Seguimiento enviado hoy mar 22/12 11:32 am + video 1:07 pm · Se le marcó sin respuesta (nota 11:33 am) y se le dejó WhatsApp preguntando si pudo revisar la cotización y ofreciendo ajustar si no se acomoda a su necesidad. Esperar respuesta.",
         "mensaje": "Hola Carlos, ¿sí pudiste echarle un ojo a la cotización puesta en Tuxtla? Si prefieres, te marco 3 minutos para revisarla juntos."
       },
       "comentario_previo": "",
@@ -588,8 +588,8 @@
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "16 d",
-        "resumen": "[MH-91100] esta otra de 26 Ton"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 1:12 pm: video por WhatsApp (previo: [MH-91100] esta otra de 26 Ton)"
       },
       "siguiente_accion": {
         "tipo": "mensaje",
@@ -756,8 +756,8 @@
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "17 d",
-        "resumen": "Manuel, ¿alguna de las articuladas te convenció? Si me dices para qué la vas a usar y en qué ciudad,"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 1:13 pm: video por WhatsApp (previo: Manuel, ¿alguna de las articuladas te convenció? Si me dices para qué la vas a usar y en qué ciudad,)"
       },
       "siguiente_accion": {
         "tipo": "esperar",
@@ -972,8 +972,8 @@
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "8 d",
-        "resumen": "El jue 10/12 3:16 pm opción 2020 de menos capacidad; preguntó “¿Es de 12 ton o 9.3?”; 3:25 pm se le contestó con audio"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 1:11 pm: video por WhatsApp (previo: El jue 10/12 3:16 pm opción 2020 de menos capacidad; preguntó “¿Es de 12 ton o 9.3?”; 3:25 pm se le contestó con audio)"
       },
       "siguiente_accion": {
         "tipo": "pedir_a_compras",
@@ -1030,9 +1030,9 @@
       "equipo_buscado": "grúa todo terreno (le gustó la Grove GMK5275); también titán de 35 t",
       "fuente": "campaña",
       "ultimo_mensaje": {
-        "quien": "lead",
-        "hace": "3 d",
-        "resumen": "Mar 15/12 11:46 am-12:15 pm: “Sí, gracias, aquí andamos, en contacto” (tras la opción MH-91550 de 265 t). Compra en enero"
+        "quien": "nosotros",
+        "hace": "hoy",
+        "resumen": "Mar 22/12 1:10 pm: video por WhatsApp (previo: Mar 15/12 11:46 am-12:15 pm: “Sí, gracias, aquí andamos, en contacto” (tras la opción MH-91550 de 265 t). Compra en enero)"
       },
       "siguiente_accion": {
         "tipo": "pedir_a_compras",
@@ -1054,9 +1054,9 @@
       "equipo_buscado": "articulada",
       "fuente": "campaña",
       "ultimo_mensaje": {
-        "quien": "lead",
-        "hace": "17 h",
-        "resumen": "Jue 17/12 3:03 pm: agradeció el cierre cordial (“Va si mil gracias · Claro q sí y muchas gracias”); por ahora no compra porque el banco aún no les autoriza el crédito"
+        "quien": "nosotros",
+        "hace": "hoy",
+        "resumen": "Mar 22/12 1:11 pm: video por WhatsApp (previo: Jue 17/12 3:03 pm: agradeció el cierre cordial (“Va si mil gracias · Claro q sí y muchas gracias”); por ahora no compra porque el banco aún no les autoriza el crédito)"
       },
       "siguiente_accion": {
         "tipo": "esperar",
@@ -1271,8 +1271,8 @@
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "8 d",
-        "resumen": "Jue 10/12 4:31 pm: “¿Pudiste revisar las grúas que te mandé?”"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 1:12 pm: video por WhatsApp (previo: Jue 10/12 4:31 pm: “¿Pudiste revisar las grúas que te mandé?”)"
       },
       "siguiente_accion": {
         "tipo": "esperar",
@@ -1823,8 +1823,8 @@
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "ayer",
-        "resumen": "Lun 21/12 3:31 pm: “Leopoldo, te marqué al mediodía. ¿A qué hora te queda mejor que te llame para lo de la articulada de 10 t?”"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 1:09 pm: video por WhatsApp (previo: Lun 21/12 3:31 pm: “Leopoldo, te marqué al mediodía. ¿A qué hora te queda mejor que te llame para lo de la articulada de 10 t?”)"
       },
       "siguiente_accion": {
         "tipo": "llamada",
@@ -2897,23 +2897,23 @@
       "nombre": "Antonio Escobar Escobar",
       "fecha_entrada": "12/11",
       "tipo": "Op",
-      "etapa": "Seguimiento",
+      "etapa": "Compra Largo Plazo",
       "vendedor": "Cinthya",
-      "equipo_buscado": "",
+      "equipo_buscado": "titán 17, 18 o 20 t / articulada 12 a 15 ($1.2M MXN, Querétaro)",
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "ayer",
-        "resumen": "Lun 21/12 3:29 pm: “Antonio, ¿te marco en la tarde para lo de la titán de 19 t? Dime a qué hora te queda” (nota 3:29 pm)"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 1:09 pm: video por WhatsApp (11:50 am pasó a Compra Largo Plazo; nota 11:49 am: estima comprar el próximo año y quiere recibir opciones)"
       },
       "siguiente_accion": {
         "tipo": "esperar",
-        "prioridad": "ambar",
-        "por_que": "Seguimiento enviado ayer lun 21/12 3:29 pm · Se le preguntó por WhatsApp a qué hora le queda la llamada para la titán de 19 t (nota 3:29 pm: mensaje para activar). Esperar respuesta.",
-        "mensaje": "Antonio, ¿te marco en la tarde para lo de la titán de 19 t? Dime a qué hora te queda 👌"
+        "prioridad": "verde",
+        "por_que": "Pasó a Compra Largo Plazo hoy mar 22/12 · Por ahora no tiene el presupuesto ($1.2M MXN) pero estima tenerlo el próximo año; seguir mandándole opciones conforme salgan.",
+        "mensaje": "Hola Antonio, te comparto esta opción por si te sirve irla viendo para el próximo año. Cualquier duda me avisas con confianza."
       },
       "comentario_previo": "no ha contestado, lo moveran de flujo",
-      "llamar": true,
+      "llamar": false,
       "no_oportunidad": false
     },
     {
@@ -3383,8 +3383,8 @@
       "fuente": "web",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "8 d",
-        "resumen": "Jue 10/12 4:56 pm: “¿Pudiste ver el video?” + oferta de la Genie Z-40"
+        "hace": "hoy",
+        "resumen": "Mar 22/12 1:12 pm: video por WhatsApp (previo: Jue 10/12 4:56 pm: “¿Pudiste ver el video?” + oferta de la Genie Z-40)"
       },
       "siguiente_accion": {
         "tipo": "esperar",
@@ -3455,8 +3455,8 @@
       "fuente": "web",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "36 d",
-        "resumen": "Me comentó que ya te mandó la que tenemos de oferta destacada aquí te mando para que puedas ver más "
+        "hace": "hoy",
+        "resumen": "Mar 22/12 1:13 pm: video por WhatsApp (previo: Me comentó que ya te mandó la que tenemos de oferta destacada aquí te mando para que puedas ver más )"
       },
       "siguiente_accion": {
         "tipo": "esperar",

@@ -1,10 +1,10 @@
 {
-  "generado": "2026-12-23T08:00-07:00",
-  "total": 161,
+  "generado": "2026-12-23T11:09-07:00",
+  "total": 162,
   "leads": [
     {
       "id": "Ld66c416f",
-      "nombre": "Lead retro CAT 416F2 (Lázaro Cárdenas, Mich.)",
+      "nombre": "Cristian",
       "fecha_entrada": "22/12",
       "tipo": "D",
       "etapa": "",
@@ -12,17 +12,17 @@
       "equipo_buscado": "Retroexcavadora Caterpillar 416F2 (vio MH-91347, 2017, 4×4, USD 52,800, Pharr TX) · Lázaro Cárdenas, Mich.",
       "fuente": "WhatsApp",
       "ultimo_mensaje": {
-        "quien": "agente",
-        "hace": "ayer",
-        "resumen": "Mar 22/12 8:50–8:55 pm (WA): pidió retroexcavadora CAT 416F2 (se le mostró MH-91347 2017, USD 52,800), precio en pesos mexicanos, proceso de compra y tiempo de entrega a Lázaro Cárdenas, Mich. Sin atención humana aún."
+        "quien": "nosotros",
+        "hace": "hoy",
+        "resumen": "Mié 23/12 8:29 am (WA): se le pidió nombre y horario para marcarle. Nota 9:11 am: se llama Cristian; no puede hablar hasta salir de trabajar a las 7:00 pm, pidió mensaje a esa hora."
       },
       "siguiente_accion": {
         "tipo": "enviar_opciones",
         "prioridad": "rojo",
-        "por_que": "Lead caliente de anoche (mar 22/12 8:50–8:55 pm WA) sin respuesta humana ni oportunidad creada en SCH. Preguntó precio en pesos, proceso y tiempo de entrega a Lázaro Cárdenas, Mich. Confirmar disponibilidad de MH-91347, explicar el proceso paso a paso y cotizar puesta en destino.",
-        "mensaje": "Hola, buen día. Vi que anoche preguntaste por la retroexcavadora Caterpillar 416F2 2017 para Lázaro Cárdenas, Michoacán. Con gusto te explico el proceso paso a paso y te preparo el estimado en pesos ya con traslado e importación. ¿Te queda bien una llamada de 5 minutos hoy o prefieres que te lo mande por aquí?"
+        "por_que": "Pidió que le escriban hoy a las 7:00 pm al salir de trabajar. Explicar proceso y estimado en pesos para Lázaro Cárdenas, Mich. (CAT 416F2 MH-91347) y crear oportunidad en SCH.",
+        "mensaje": "Hola Cristian, buenas tardes. Como quedamos, te escribo ahora que ya sales. Sobre la retroexcavadora CAT 416F2 2017 para Lázaro Cárdenas, Michoacán: te resumo el proceso paso a paso y te armo el estimado en pesos ya con traslado e importación. ¿Te late que lo revisemos por aquí o prefieres una llamada rápida?"
       },
-      "comentario_previo": "Aún sin oportunidad en SCH (crearla al validar interés). Contacto en HighLevel sin nombre completo.",
+      "comentario_previo": "Aún sin oportunidad en SCH (crearla al validar interés). Pidió que le escriban hoy a las 7:00 pm al salir de trabajar.",
       "llamar": true,
       "no_oportunidad": false
     },
@@ -36,15 +36,15 @@
       "equipo_buscado": "Grúa articulada ~15 t (le gustó MH-91361, Palfinger 2016 de 14 t)",
       "fuente": "campaña",
       "ultimo_mensaje": {
-        "quien": "lead",
-        "hace": "ayer",
-        "resumen": "Mar 22/12 8:30 pm (WA): respondió “Si algo así estoy buscando” después de que en la mañana (9:36 am) se le envió la Palfinger 2016 de 14 t (MH-91361) y se le marcó (9:54 am)."
+        "quien": "nosotros",
+        "hace": "hoy",
+        "resumen": "Mié 23/12 8:21 am (WA): se le preguntó si la Palfinger 2016 de 14 t (MH-91361) le sirve o busca otras opciones y se le ofreció cotizarla puesta en obra (previo: anoche 8:30 pm respondió “Si algo así estoy buscando”)."
       },
       "siguiente_accion": {
         "tipo": "llamar",
         "prioridad": "rojo",
         "por_que": "Respondió anoche (mar 22/12 8:30 pm) confirmando interés en la Palfinger 2016 de 14 t (MH-91361). Volver a contactarlo hoy temprano para agendar llamada, confirmar ciudad de entrega y cotizarla. Nota: tiene antecedente cerrado en Ventas (No Oportunidad); definir si se reabre en SCH o se canaliza a Ventas.",
-        "mensaje": "Hola Oscar, buen día. Qué gusto leer tu mensaje de anoche. La Palfinger 2016 de 14 toneladas que te pasé se ve muy bien para lo que buscas; ¿en qué ciudad la necesitarías para revisarte el costo puesto allá? Si tienes 5 minutos hoy te marco rápido."
+        "mensaje": "Hola Oscar, ¿cómo ves la Palfinger 2016 de 14 toneladas que te pasé? Si te sirve, dime en qué ciudad la ocuparías para pasarte el costo puesta allá; y si buscas algo distinto, con confianza me dices y te busco otras opciones."
       },
       "comentario_previo": "Reingresó por anuncio de FB lun 21/12 9:02 pm. Seguimiento de Cinthya mar 22/12 8:29–9:54 am. Antecedente previo en Ventas marcado como No Oportunidad.",
       "llamar": true,
@@ -60,15 +60,15 @@
       "equipo_buscado": "Grúa (sin especificar tipo ni capacidad)",
       "fuente": "campaña",
       "ultimo_mensaje": {
-        "quien": "agente",
-        "hace": "ayer",
-        "resumen": "Mar 22/12 4:57 pm (WA): escribió por anuncio de grúas; el asistente no pudo consultar el inventario en ese momento y solo le preguntó si busca titán u otro tipo de grúa. Sin respuesta."
+        "quien": "nosotros",
+        "hace": "hoy",
+        "resumen": "Mié 23/12 8:25 y 9:02 am (WA): saludo humano preguntando si busca titán o articulada y proponiendo llamada breve (nota 8:26 am). (Previo: mar 22/12 4:37 pm recibió video por WA y 4:57 pm respondió interesado en grúa.)"
       },
       "siguiente_accion": {
         "tipo": "enviar_opciones",
         "prioridad": "ambar",
         "por_que": "El asistente falló al consultar las grúas publicadas ayer mar 22/12 4:57 pm. Enviar seguimiento humano pidiendo tipo de grúa, capacidad y ciudad para compartirle opciones actualizadas.",
-        "mensaje": "Hola Miguel, buen día. Vi que ayer nos escribiste preguntando por grúas disponibles y el sistema no te alcanzó a mostrar opciones. ¿Buscas grúa titán o articulada, y de qué capacidad aproximada? Con eso te mando opciones al día."
+        "mensaje": "Hola Miguel, ¿pudiste ver mi mensaje de hace rato? Con que me digas si buscas titán o articulada y capacidad aproximada, te mando opciones disponibles hoy mismo."
       },
       "comentario_previo": "Contacto de reactivación/anuncio FB; sin oportunidad en SCH ni en Ventas.",
       "llamar": false,
@@ -84,9 +84,9 @@
       "equipo_buscado": "Retroexcavadora (backhoe)",
       "fuente": "Facebook",
       "ultimo_mensaje": {
-        "quien": "lead",
-        "hace": "ayer",
-        "resumen": "Mar 22/12 10:37 pm (FB): “Do you have a backhoe”. Sin respuesta aún."
+        "quien": "nosotros",
+        "hace": "hoy",
+        "resumen": "Mié 23/12 8:24 am (FB): se le envió link al catálogo de retroexcavadoras y se le preguntó si busca algo en particular."
       },
       "siguiente_accion": {
         "tipo": "enviar_opciones",
@@ -1127,8 +1127,8 @@
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "ayer",
-        "resumen": "Mar 22/12 1:10 pm: video por WhatsApp (previo: Mar 15/12 11:46 am-12:15 pm: “Sí, gracias, aquí andamos, en contacto” (tras la opción MH-91550 de 265 t). Compra en enero)"
+        "hace": "hoy",
+        "resumen": "Mié 23/12 10:00 am (WA): “Hola David, cómo estan? dandote seguimiento, no te ha comentado nada tu jefe?” (previo: mar 22/12 1:10 pm video por WA)."
       },
       "siguiente_accion": {
         "tipo": "pedir_a_compras",
@@ -3455,14 +3455,14 @@
       "fuente": "campaña",
       "ultimo_mensaje": {
         "quien": "nosotros",
-        "hace": "ayer",
-        "resumen": "Mar 22/12 9:43–9:47 am (WA + nota 9:44 am): se le preguntó si deja un parcial hoy para asegurar el equipo o si espera a mañana miércoles 23 que le pagan."
+        "hace": "hoy",
+        "resumen": "Mié 23/12 9:17–9:55 am (WA): “No la reservaron” + 2 videos de titán entregada/equipo. Nota 9:50 am: deja en visto y no contesta llamadas ni ayer ni hoy."
       },
       "siguiente_accion": {
         "tipo": "llamada",
         "prioridad": "rojo",
-        "por_que": "Justin presenta propuesta · Ayer mar 22/12 9:43–9:47 am se le escribió para confirmar si deja un parcial hoy para asegurar el equipo (nota 9:44 am) o si espera a mañana miércoles 23 en cuanto le caiga el pago. Pendiente su respuesta hoy.",
-        "mensaje": "¡Qué onda, Armando! Buen día. Nada más quedo al pendiente de lo que te escribí temprano: me avisas si te late apartar hoy con un parcial o si nos coordinamos mañana miércoles en cuanto te caiga el pago."
+        "por_que": "Hoy miércoles 23 era su día prometido de pago, pero dejó en visto y no contesta llamadas ayer ni hoy (nota 9:50 am). Mantener al radar con Justin para presentar propuesta en cuanto responda.",
+        "mensaje": "¡Qué onda, Armando! Solo paso a dejarte tranquilidad: la titán sigue disponible y sin presiones. Avísame en cuanto tengas chance cómo vas con el pago de hoy para coordinarnos con la propuesta y apartarla a tiempo."
       },
       "comentario_previo": "batalloso para contestar, pendiente recibir y enviar opciones",
       "llamar": true,
@@ -3875,6 +3875,30 @@
       "comentario_previo": "No quiso servicio",
       "llamar": false,
       "no_oportunidad": true
+    },
+    {
+      "id": "Ljs2308gr",
+      "nombre": "Jesús",
+      "fecha_entrada": "23/12",
+      "tipo": "D",
+      "etapa": "",
+      "vendedor": "Cinthya",
+      "equipo_buscado": "Grúa (titán o articulada por confirmar)",
+      "fuente": "campaña",
+      "ultimo_mensaje": {
+        "quien": "nosotros",
+        "hace": "hoy",
+        "resumen": "Mié 23/12 9:30 y 10:01 am (WA): seguimiento humano preguntando si busca titán o articulada y ofreciendo llamada breve (previo: 8:04 am entró por anuncio y 8:05 am el asistente le mandó 3 opciones)."
+      },
+      "siguiente_accion": {
+        "tipo": "enviar_opciones",
+        "prioridad": "ambar",
+        "por_que": "Entró hoy 8:04 am por anuncio de grúas y dejó de responder tras las 3 opciones del agente (nota 9:30 am). Esperar respuesta al toque de 9:30/10:01 am o retomar en la tarde; aún sin oportunidad en SCH.",
+        "mensaje": "Hola Jesús, buena tarde. ¿Alcanzaste a revisar las opciones que te mandó el sistema? Si me dices si buscas titán o articulada y de qué capacidad, te filtro algo más puntual."
+      },
+      "comentario_previo": "Aún sin oportunidad en SCH (crearla al validar interés).",
+      "llamar": false,
+      "no_oportunidad": false
     }
   ]
 }
